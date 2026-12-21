@@ -1,13 +1,10 @@
 <div align="center">
   <img src="./banner.svg" alt="Application & Software Releases Banner" width="100%" />
   <br /><br />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Official+Public+Releases+%26+Downloads+Hub;Direct+One-Click+Downloads+%E2%80%A2+APK+%E2%80%A2+EXE+%E2%80%A2+IPA;Built+by+MD+Mehedi+Hasan" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Official+Public+Releases+%26+Downloads+Hub;Android+APK+%E2%80%A2+Windows+EXE+%E2%80%A2+iOS+IPA+%E2%80%A2+Web+Apps;Built+by+MD+Mehedi+Hasan" alt="Typing SVG" />
   <p>
-    <a href="https://github.com/mdmehedihasan3580-coder/Application-and-Software/releases/tag/hishabkhata-v1.0.4">
-      <img src="https://img.shields.io/badge/Latest_Release-HishabKhata_v1.0.4-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Latest Release HishabKhata v1.0.4" />
-    </a>
-    <a href="https://github.com/mdmehedihasan3580-coder/Application-and-Software/releases/download/hishabkhata-v1.0.4/hishabkhata-personal-android.apk">
-      <img src="https://img.shields.io/badge/Download_APK-Personal_v1.0.4-238636?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" />
+    <a href="https://github.com/mdmehedihasan3580-coder/Application-and-Software/releases">
+      <img src="https://img.shields.io/badge/Releases-Download_Builds-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Releases — Download Builds" />
     </a>
     <a href="https://hisab-khata-web.vercel.app/">
       <img src="https://img.shields.io/badge/HishabKhata-Live_Web_App-1a7f37?style=for-the-badge&logo=vercel&logoColor=white" alt="HishabKhata Live Web App" />
@@ -24,7 +21,7 @@
 
 Welcome to **Application & Software Releases** — the official public distribution hub for applications, desktop builds, and mobile installers developed by **MD Mehedi Hasan**.
 
-Here you will find verified release packages (`.apk`, `.exe`, `.ipa`) with **direct one-click download links**, live web app access, release notes, and quick installation guides. New applications and updates will continue to be added to this hub.
+Here you will find verified release packages (`.apk`, `.exe`, `.ipa`) with direct one-click download links below, live web app access, release notes, and quick installation guides. New applications and updates will continue to be added to this hub.
 
 ---
 
@@ -41,7 +38,7 @@ Here you will find verified release packages (`.apk`, `.exe`, `.ipa`) with **dir
 **হিসাবখাতা (HishabKhata) `v1.0.4` — Personal Edition** is a clean, bilingual (**Bangla / English**) personal finance tracker designed for fast daily bookkeeping across mobile, desktop, and web:
 
 - **Personal Finance Made Simple** — Track daily income & expenses, category budgets, personal lending, and multi-wallet balances (*Cash, bKash, Nagad, Card & Bank*) with real-time Cloud Sync or 100% offline Local mode.
-- **Direct Personal Edition Downloads** — Only the **Personal Edition** installers are hosted here for instant one-click download.
+- **Direct Personal Edition Downloads** — Only the **Personal Edition** installers are hosted here for instant one-click download in the table below.
 - **Live Web App:** [hisab-khata-web.vercel.app](https://hisab-khata-web.vercel.app/)
 - **Release Notes & Checksums:** [HishabKhata v1.0.4 (Personal Edition)](https://github.com/mdmehedihasan3580-coder/Application-and-Software/releases/tag/hishabkhata-v1.0.4)
 
