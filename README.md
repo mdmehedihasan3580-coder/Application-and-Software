@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" alt="Application & Software Releases Banner" width="100%" />
+  <img src="./assets/banner.svg" alt="Application & Software Releases Banner" width="100%" />
   <br /><br />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Official+Public+Releases+%26+Downloads+Hub;Android+APK+%E2%80%A2+Windows+EXE+%E2%80%A2+iOS+IPA+%E2%80%A2+Web+Apps;Built+by+MD+Mehedi+Hasan" alt="Typing SVG" />
   <p>
@@ -29,9 +29,9 @@ Here you will find verified release packages (`.apk`, `.exe`, `.ipa`) with direc
 
 <a href="https://github.com/mdmehedihasan3580-coder/Application-and-Software/releases/tag/hishabkhata-v1.0.4">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./hishabkhata-card.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./hishabkhata-card-light.svg">
-    <img src="./hishabkhata-card.svg" alt="হিসাবখাতা (HishabKhata) — Personal & Business Expense Tracker" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hishabkhata-card.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hishabkhata-card-light.svg">
+    <img src="./assets/hishabkhata-card.svg" alt="হিসাবখাতা (HishabKhata) — Personal & Business Expense Tracker" width="100%">
   </picture>
 </a>
 
