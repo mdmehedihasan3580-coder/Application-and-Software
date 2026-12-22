@@ -52,8 +52,8 @@ Here you will find verified release packages (`.apk`, `.exe`, `.ipa`) with direc
 | :--- | :---: | :--- | :---: | :--- |
 | **🌐 Web App** | Browser (Live) | Instant Access (No install required) | — | [🌐 Open Live App](https://hisab-khata-web.vercel.app/) |
 | **🤖 Android** | `.apk` | Personal (`hishabkhata-personal-android.apk`) | `3.77 MB` | [⬇️ Download (.apk)](https://github.com/mdmehedihasan3580-coder/Application-and-Software/releases/download/hishabkhata-v1.0.4/hishabkhata-personal-android.apk) |
-| **🪟 Windows Setup** | `.exe` (x64) | Personal Installer (`hishabkhata-personal-setup-x64.exe`) | `87.8 MB` | [⬇️ Download Setup (.exe)](https://github.com/mdmehedihasan3580-coder/Application-and-Software/releases/download/hishabkhata-v1.0.4/hishabkhata-personal-setup-x64.exe) |
-| **🪟 Windows Portable** | `.exe` (x64) | Personal Portable (`hishabkhata-personal-portable-x64.exe`) | `80.7 MB` | [⬇️ Download Portable (.exe)](https://github.com/mdmehedihasan3580-coder/Application-and-Software/releases/download/hishabkhata-v1.0.4/hishabkhata-personal-portable-x64.exe) |
+| **🪟 Windows Setup** | `.exe` (x64) | Personal Installer (`hishabkhata-personal-setup-x64.exe`) | `87.8 MB` | [⬇️ Download (.exe)](https://github.com/mdmehedihasan3580-coder/Application-and-Software/releases/download/hishabkhata-v1.0.4/hishabkhata-personal-setup-x64.exe) |
+| **🪟 Windows Portable** | `.exe` (x64) | Personal Portable (`hishabkhata-personal-portable-x64.exe`) | `80.7 MB` | [⬇️ Download (.exe)](https://github.com/mdmehedihasan3580-coder/Application-and-Software/releases/download/hishabkhata-v1.0.4/hishabkhata-personal-portable-x64.exe) |
 | **🍎 iOS** | `.ipa` (Unsigned) | Personal Sideload (`hishabkhata-personal-ios.ipa`) | `2.05 MB` | [⬇️ Download (.ipa)](https://github.com/mdmehedihasan3580-coder/Application-and-Software/releases/download/hishabkhata-v1.0.4/hishabkhata-personal-ios.ipa) |
 
 ---
